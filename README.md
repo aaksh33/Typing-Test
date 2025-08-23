@@ -23,3 +23,6 @@ HTML – Structure and content layout
 CSS – Styling and animations
 
 JavaScript – Timer, scoring logic, input handling
+
+
+![typingtest](https://github.com/aaksh33/Typing-Test/blob/main/typingtest.png)
